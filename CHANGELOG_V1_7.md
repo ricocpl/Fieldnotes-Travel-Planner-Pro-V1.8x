@@ -1,0 +1,7 @@
+# V1.7 — iPad Productivity Edition (partial release)
+
+- Actual V1.6 iPad application retained; compact 52px application header + 53px calendar toolbar at tested 820px width. Removed duplicate visible heading and moved controls into popovers/More. Existing actions remain accessible through menus and activity details.
+- Independent calendar axes; scale sliders, zoom buttons, link axes, fit width/height/screen, custom and automatic activity time bounds, whole-trip overview and calendar focus mode. Calendar-only two-finger gesture handler included, real-device verification outstanding.
+- Documents tab derives current-trip attachment list, filters, search, grouping, sorting, favourites, previous/next, Go to Activity, reading layout, download/share and native viewer. Original binary store remains the source of truth.
+- Local PDF.js optional integration with single-page canvas rendering, zoom/fit/rotate/page controls and cancellation; **official runtime assets not bundled due to inaccessible download, untested against real distribution**. Native fallback retained. Multi-page continuous scrolling, PDF gestures/search/reading-position restoration, resizable documents divider not completed.
+- New `trip.ui.presentation17` presentation preferences; database name, schema 4, IndexedDB v2, backup format 2 and PDF stores unchanged. Existing backup core retained except version labels. No map engine changes or user data reset.
